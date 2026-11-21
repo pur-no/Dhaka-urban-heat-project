@@ -1,0 +1,9 @@
+# Large or re-downloadable data: documented in docs/data_manifest.csv instead
+data/raw/
+data/processed/
+*.tif
+*.zip
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
