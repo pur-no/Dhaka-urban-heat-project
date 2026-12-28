@@ -37,8 +37,3 @@ files with the checksums in `docs/data_manifest.csv` and stops if any differ.
 - Contains modified Copernicus Sentinel data 2025, `S2B_MSIL2A_20250405T042659_R133_T46QBM_20250405T063356`.
 
 Both were accessed through Microsoft Planetary Computer.
-
-## Use of AI
-Claude (Anthropic) guided the research design, wrote the scripts, ran scripts 04-06 and drafted the report.
-Abrar Ahsan Purno chose the topic, set the research questions and standards, built the environment,
-and ran the data search and download.
