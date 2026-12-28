@@ -1,0 +1,6 @@
+item,cells_30m,percent,km2
+Study-area cells,100456,100.0,90.41
+Cloud or shadow,0,0.0,0.0
+Water (Landsat QA or NDVI < 0),3530,3.51,3.18
+Strip beside water,2651,2.64,2.39
+Land cells analysed,94275,93.85,84.85
